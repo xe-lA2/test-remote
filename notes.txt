@@ -1,3 +1,6 @@
 git init für den start // just testing arraound
 git add <file>
 git commit -m "your commit message"
+git reset --soft head~1
+git reset --mixed head~1
+git reset --hard head~1
